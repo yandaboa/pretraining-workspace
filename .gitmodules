@@ -1,0 +1,6 @@
+[submodule "abc"]
+	path = abc
+	url = git@github.com:yandaboa/abc.git
+[submodule "RoboticsDiffusionTransformer"]
+	path = RoboticsDiffusionTransformer
+	url = git@github.com:yandaboa/RoboticsDiffusionTransformer.git

@@ -1,0 +1,10 @@
+.DS_Store
+.env
+.direnv/
+.idea/
+.vscode/
+*.swp
+*.tmp
+*.log
+__pycache__/
+.pytest_cache/
