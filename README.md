@@ -3,6 +3,9 @@
 This repository pins the code used for robotics pretraining and keeps large
 datasets, caches, checkpoints, shuffle buffers, and logs outside Git history.
 
+See the [ABC vs. RDT infrastructure map](docs/architecture.md) for the
+repository topology, data pipelines, environments, and storage boundaries.
+
 ## Repository Layout
 
 ```text
